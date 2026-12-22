@@ -3,6 +3,8 @@
 # Varbase AI SEO
 [![Varbase AI SEO](https://img.shields.io/badge/Varbase%20AI%20SEO-1.0.1-0d6efc?labelColor=001d38&style=flat-square)](https://www.drupal.org/project/varbase_ai_seo)
 
+> **1.1.x is the Drupal 12 line** (`1.1.x-dev`, no release yet). It supports Drupal 12 only. Drupal 11 sites update to 1.0.x first, upgrade to Drupal 12, then move to 1.1.x.
+
 An **opt-in** Drupal recipe that generates the **SEO title** and **SEO description** of Blog posts and
 Utility pages with AI: when a node is saved, and in bulk over existing content.
 
